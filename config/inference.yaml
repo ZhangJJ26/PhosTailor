@@ -1,0 +1,9 @@
+sequence_encoder_type: plm
+plm_model_name: facebook/esm2_t6_8M_UR50D
+plm_source: online
+plm_tuning_method: lora
+plm_adapter_rank: 32
+freeze_plm_backbone: true
+max_seq_len: 1022
+kinase_max_seq_len: 1020
+device: cpu

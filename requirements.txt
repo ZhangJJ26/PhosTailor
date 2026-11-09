@@ -1,0 +1,10 @@
+torch==2.5.1
+transformers==4.48.1
+peft==0.17.1
+gemmi==0.7.5
+PyYAML==6.0.3
+tqdm==4.67.1
+# Additional imports used by the COMPASS teacher only.
+fair-esm==2.0.1
+numpy==2.3.3
+scikit-learn==1.7.2
